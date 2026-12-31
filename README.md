@@ -19,7 +19,7 @@ kirim file `setup-mining-muse.sh` ke Muse, terus suruh jalankan:
 **Cara 2 — satu baris (habis repo ini di-push ke GitHub):**
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/<username-kamu>/muse-mining-setup/main/setup-mining-muse.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/kepo-source/minix/main/setup-mining-muse.sh)
 ```
 
 ## Setting CPU
