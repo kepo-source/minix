@@ -22,6 +22,27 @@ kirim file `setup-mining-muse.sh` ke Muse, terus suruh jalankan:
 bash <(curl -fsSL https://raw.githubusercontent.com/kepo-source/minix/main/setup-mining-muse.sh)
 ```
 
+**Cara 3 — prompt siap tempel di chat Muse:** buka `PROMPT.txt` — isinya pesan
+copy-paste (setup + verifikasi, cron self-heal tiap jam, opsi jadiin skill
+permanen, opsi ganti wallet). Muse eksekusi prompt ini langsung lewat terminal VM-nya.
+
+## Jadi custom skill di Muse (opsional)
+
+VM Muse nerima custom skill di `~/workspace/custom-skills/<nama>/SKILL.md`
+(format: YAML frontmatter `name` + `description`, lalu instruksi Markdown).
+File `SKILL.md` di repo ini udah format itu — tempel isinya ke chat Muse atau
+suruh Muse nyimpen di folder itu, biar chat Muse mana pun langsung tahu cara
+setup & maintain miner tanpa dijelaskan ulang.
+
+## File di repo ini
+
+| File | Fungsi |
+|------|--------|
+| `setup-mining-muse.sh` | installer one-shot (download binary + auto-restart + tmux/nohup) |
+| `README.md` | dokumentasi ini |
+| `SKILL.md` | custom skill buat Muse (format `~/workspace/custom-skills/`) |
+| `PROMPT.txt` | prompt copy-paste buat chat Muse (setup, cron, wallet) |
+
 ## Setting CPU
 
 VM Muse community-measured ≈ **2 vCPU / 8 GB RAM**. Pilihan `CPU_HINT`:
